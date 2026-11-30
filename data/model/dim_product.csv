@@ -1,0 +1,48 @@
+product_key,product,sub_product,product_group
+1,Checking or savings account,CD (Certificate of Deposit),Checking and savings
+2,Checking or savings account,Checking account,Checking and savings
+3,Checking or savings account,Not specified,Checking and savings
+4,Checking or savings account,Other banking product or service,Checking and savings
+5,Checking or savings account,Savings account,Checking and savings
+6,Credit card or prepaid card,General-purpose credit card or charge card,Credit card
+7,Credit card or prepaid card,General-purpose prepaid card,Credit card
+8,Credit card or prepaid card,Gift card,Credit card
+9,Credit card or prepaid card,Government benefit card,Credit card
+10,Credit card or prepaid card,Payroll card,Credit card
+11,Credit card or prepaid card,Store credit card,Credit card
+12,"Credit reporting, credit repair services, or other personal consumer reports",Credit repair services,Credit reporting
+13,"Credit reporting, credit repair services, or other personal consumer reports",Credit reporting,Credit reporting
+14,"Credit reporting, credit repair services, or other personal consumer reports",Other personal consumer report,Credit reporting
+15,Debt collection,Auto debt,Debt collection
+16,Debt collection,Credit card debt,Debt collection
+17,Debt collection,Federal student loan debt,Debt collection
+18,Debt collection,I do not know,Debt collection
+19,Debt collection,Medical debt,Debt collection
+20,Debt collection,Mortgage debt,Debt collection
+21,Debt collection,Other debt,Debt collection
+22,Debt collection,Payday loan debt,Debt collection
+23,Debt collection,Private student loan debt,Debt collection
+24,"Money transfer, virtual currency, or money service",Check cashing service,Money transfer
+25,"Money transfer, virtual currency, or money service",Debt settlement,Money transfer
+26,"Money transfer, virtual currency, or money service",Domestic (US) money transfer,Money transfer
+27,"Money transfer, virtual currency, or money service",Foreign currency exchange,Money transfer
+28,"Money transfer, virtual currency, or money service",International money transfer,Money transfer
+29,"Money transfer, virtual currency, or money service",Mobile or digital wallet,Money transfer
+30,"Money transfer, virtual currency, or money service",Money order,Money transfer
+31,"Money transfer, virtual currency, or money service",Refund anticipation check,Money transfer
+32,"Money transfer, virtual currency, or money service",Traveler's check or cashier's check,Money transfer
+33,"Money transfer, virtual currency, or money service",Virtual currency,Money transfer
+34,Mortgage,Conventional home mortgage,Mortgage
+35,Mortgage,FHA mortgage,Mortgage
+36,Mortgage,Home equity loan or line of credit (HELOC),Mortgage
+37,Mortgage,Other type of mortgage,Mortgage
+38,Mortgage,Reverse mortgage,Mortgage
+39,Mortgage,VA mortgage,Mortgage
+40,"Payday loan, title loan, or personal loan",Installment loan,Other loans
+41,"Payday loan, title loan, or personal loan",Payday loan,Other loans
+42,"Payday loan, title loan, or personal loan",Personal line of credit,Other loans
+43,"Payday loan, title loan, or personal loan",Title loan,Other loans
+44,Student loan,Federal student loan servicing,Other loans
+45,Student loan,Private student loan,Other loans
+46,Vehicle loan or lease,Lease,Other loans
+47,Vehicle loan or lease,Loan,Other loans
