@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Customer Complaints: Executive Brief</title>
+<style>
+  @page { size: 1600px 1270px; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Inter, "Segoe UI", Arial, sans-serif; color: #1A1A1A; background: #fff; width: 1600px; }
+  .page { width: 1600px; height: 1270px; padding: 40px 52px; position: relative; }
+  .top { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 3px solid #0F4C5C; padding-bottom: 14px; }
+  .eyebrow { font-size: 14px; color: #333; font-weight: 500; display: flex; align-items: baseline; }
+  .eyebrow .ds { font-size: 22px; font-weight: 800; color: #1A1A1A; margin-right: 20px; }
+  .eyebrow .sec { margin-left: 20px; }
+  h1 { font-size: 30px; font-weight: 800; margin-top: 6px; }
+  .by { font-size: 13px; text-align: right; color: #333; line-height: 1.5; }
+  .headline { margin-top: 16px; font-size: 18px; line-height: 1.45; max-width: 1400px; }
+  .headline b { color: #0F4C5C; }
+  .kpis { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; margin-top: 20px; }
+  .kpi { background: #E3EFF2; border-left: 7px solid #0F4C5C; padding: 13px 16px 12px 16px; border-radius: 6px; }
+  .kpi.alert { background: #FBE6E0; border-left-color: #C8553D; }
+  .kpi .l { font-size: 12px; font-weight: 700; color: #1A1A1A; }
+  .kpi .v { font-size: 31px; font-weight: 800; margin-top: 4px; color: #0F4C5C; }
+  .kpi.alert .v { color: #A63A25; }
+  .kpi .s { font-size: 12.5px; margin-top: 2px; color: #1A1A1A; }
+  .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 22px; margin-top: 18px; }
+  .card { border: 1.5px solid #9CC5CF; border-radius: 8px; padding: 14px 18px 12px; background: #fff; }
+  .card .step { font-size: 11.5px; font-weight: 700; color: #0F4C5C; }
+  .card .step.alert { color: #C8553D; }
+  .card h3 { font-size: 17px; font-weight: 800; margin-top: 3px; }
+  .card .sub { font-size: 12.5px; color: #333; margin-top: 2px; }
+  .card img { width: 100%; display: block; margin-top: 4px; }
+  .insight { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; background: #F3F8F9; border-left: 4px solid #0F4C5C; padding: 8px 12px; margin-top: 6px; font-size: 13px; line-height: 1.42; }
+  .insight.alert { border-left-color: #C8553D; background: #FBF1EE; }
+  .insight b { display: block; font-size: 11px; color: #0F4C5C; margin-bottom: 1px; }
+  .insight.alert b { color: #C8553D; }
+  .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 16px; }
+  .model { display: grid; grid-template-columns: 1fr 1.1fr 1fr; grid-template-rows: auto auto auto; gap: 10px 26px; align-items: center; margin-top: 10px; position: relative; }
+  .tbl { border: 1.5px solid #9CC5CF; border-radius: 6px; font-size: 12px; background: #fff; }
+  .tbl .h { background: #9CC5CF; color: #1A1A1A; font-weight: 700; padding: 4px 8px; border-radius: 4px 4px 0 0; }
+  .tbl .b { padding: 4px 8px; line-height: 1.45; color: #1A1A1A; }
+  .tbl.fact { border-color: #0F4C5C; grid-row: 1 / span 3; grid-column: 2; }
+  .tbl.fact .h { background: #0F4C5C; color: #fff; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 26px; margin-top: 18px; }
+  .grid img { width: 100%; display: block; }
+  .foot { position: absolute; bottom: 18px; left: 52px; right: 52px; font-size: 11.5px; color: #333; display: flex; justify-content: space-between; }
+  /* page 2 */
+  h2 { font-size: 22px; font-weight: 800; margin: 18px 0 10px; color: #0F4C5C; }
+  .cols { display: grid; grid-template-columns: 1.05fr 1fr; gap: 34px; }
+  .finding { margin-bottom: 9px; background: #FBE6E0; border-left: 6px solid #C8553D; border-radius: 6px; padding: 8px 14px; }
+  .finding.neutral { background: #E3EFF2; border-left-color: #0F4C5C; }
+  .finding h3 { font-size: 15.5px; font-weight: 700; }
+  .finding p { font-size: 14px; line-height: 1.45; margin-top: 2px; }
+  .rec { border-left: 6px solid #0F4C5C; border-radius: 6px; padding: 8px 14px; margin-bottom: 9px; background: #E3EFF2; }
+  .rec h3 { font-size: 15.5px; font-weight: 700; }
+  .rec p { font-size: 14px; line-height: 1.45; margin-top: 2px; }
+  .note { font-size: 12.5px; color: #333; margin-top: 4px; }
+  table { border-collapse: collapse; width: 100%; font-size: 13px; margin-top: 6px; }
+  th { text-align: left; background: #0F4C5C; color: #fff; padding: 6px 8px; font-weight: 600; }
+  td { padding: 6px 8px; border-bottom: 1px solid #D6E7EB; }
+</style>
+</head>
+<body>
+
+<!-- ============================ PAGE 1 ============================ -->
+<section class="page">
+  <div class="top">
+    <div>
+      <div class="eyebrow"><span class="ds">Consumer Complaints</span>US retail bank complaint records, May 2017 to August 2023<span class="sec">Customer experience review</span></div>
+      <h1>Complaints rose 64% in four years, and everyday banking drove most of it</h1>
+    </div>
+    <div class="by">Prepared by Charity Umoh<br>Business Analyst | Business Intelligence</div>
+  </div>
+
+  <p class="headline">
+    Customer complaints rose <b>64% between 2018 and 2022</b> and continued to rise in 2023. <b>Everyday banking</b> accounted for most of the increase, and <b>money transfers</b> were the fastest growing product, with fraud making up most of those complaints.
+    Response times <b>worsened in 2021</b> and have yet to return to earlier levels. The bank <b>reimbursed customers in one in four</b> closed cases.
+  </p>
+
+  <div class="kpis">
+    <div class="kpi"><div class="l">Complaints analysed</div><div class="v">62,516</div><div class="s">May 2017 to Aug 2023</div></div>
+    <div class="kpi alert"><div class="l">Growth 2018 to 2022</div><div class="v">+64%</div><div class="s">7,884 to 12,936 a year · 2023 still +10%</div></div>
+    <div class="kpi alert"><div class="l">Closed with money back</div><div class="v">24.1%</div><div class="s">14,697 of 61,022 closed complaints</div></div>
+    <div class="kpi alert"><div class="l">Peak late responses</div><div class="v">18.8%</div><div class="s">Q3 2021, from 0.2% in Q4 2019</div></div>
+    <div class="kpi alert"><div class="l">Transfer fraud complaints</div><div class="v">4.3×</div><div class="s">153 in 2018 to 661 in 2022</div></div>
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <div class="step">How big is the problem</div>
+      <h3>Everyday banking drove 72% of the increase in complaints</h3>
+      <div class="sub">Complaints received per year, everyday banking vs all other products</div>
+      <img src="../images/dashboard/01_growth.png" alt="Growth">
+      <div class="insight"><div><b>Insight</b>Total complaints rose 64% from 2018 to 2022 and continued to rise in 2023. Checking, savings and credit card complaints increased from 4,983 to 8,616, accounting for 72% of the net increase. Mortgage complaints fell by 529.</div><div><b>So what</b>Focus the review on everyday banking, where most of the increase came from.</div></div>
+    </div>
+    <div class="card">
+      <div class="step alert">Why it is costly</div>
+      <h3>Fee and debit card complaints are refunded the most</h3>
+      <div class="sub">Checking accounts, "Managing an account": share of closed complaints resolved with money back</div>
+      <img src="../images/dashboard/02_refunds.png" alt="Refunds">
+      <div class="insight alert"><div><b>Insight</b>One in four closed complaints ended with money back to the customer. Within checking account complaints about managing an account, fees (60%) and debit cards (43%) had the highest refund rates.</div><div><b>So what</b>Look at fees and debit cards to understand what drives refunds. The refund rate shows how often customers got money back; whether the bank caused the problem needs the findings from those cases.</div></div>
+    </div>
+    <div class="card">
+      <div class="step alert">Where service broke</div>
+      <h3>Late responses jumped from almost zero to 19% in 2021</h3>
+      <div class="sub">Share of closed complaints not answered on time, by quarter. Coral marks quarters at 5% or more</div>
+      <img src="../images/dashboard/03_timeliness.png" alt="Timeliness">
+      <div class="insight alert"><div><b>Insight</b>Up from 0.2% in Q4 2019 to 18.8% in Q3 2021. Response timeliness has yet to return to its earlier level, reaching 12% again in Q1 2023.</div><div><b>So what</b>Track late responses by product to see where customers are still waiting.</div></div>
+    </div>
+    <div class="card">
+      <div class="step alert">The emerging risk</div>
+      <h3>Fraud complaints on money transfers are four times higher</h3>
+      <div class="sub">Money transfer complaints classed as "Fraud or scam", per year</div>
+      <img src="../images/dashboard/04_fraud.png" alt="Fraud">
+      <div class="insight alert"><div><b>Insight</b>Up from 153 in 2018 to 661 in 2022. Money transfers were the fastest growing product (3.4× over the period), and fraud made up 64% of their complaints in 2022.</div><div><b>So what</b>Examine transfer fraud to understand the fastest growing part of the complaint base.</div></div>
+    </div>
+  </div>
+
+  <div class="foot"><span>Source: CFPB Consumer Complaint Database extract for a single US retail bank (62,516 complaints). Every figure is reconciled between SQL and Python.</span><span>Page 1 of 2</span></div>
+</section>
+
+<!-- ============================ PAGE 2 ============================ -->
+<section class="page">
+  <div class="top">
+    <div>
+      <div class="eyebrow"><span class="ds">Consumer Complaints</span>US retail bank complaint records, May 2017 to August 2023<span class="sec">Findings and proposed actions</span></div>
+      <h1>What is happening, why it matters, and what to do next</h1>
+    </div>
+    <div class="by">Prepared by Charity Umoh<br>Business Analyst | Business Intelligence</div>
+  </div>
+
+  <div class="cols">
+    <div>
+      <h2>What the data shows</h2>
+      <div class="finding"><h3>1. Most of the growth is everyday banking</h3>
+        <p>Checking, savings and credit card complaints went from 4,983 in 2018 to 8,616 in 2022. That is 72% of the whole increase. Mortgage complaints fell by 529 in the same years. January to August 2023 is 10% higher than the same months of 2022.</p></div>
+      <div class="finding neutral"><h3>2. One issue is a quarter of all complaints</h3>
+        <p>"Managing an account" on checking accounts is 14,729 closed complaints, 24% of the total. The biggest parts are deposits and withdrawals (5,475) and debit or ATM card problems (3,275).</p></div>
+      <div class="finding"><h3>3. Fees and debit cards have the highest refund rates</h3>
+        <p>Fee complaints ended with money back 60% of the time and debit or ATM card complaints 43%. Across all products it is 24%. The refund rate shows how often customers got money back; whether the bank caused the problem needs the findings from those cases.</p></div>
+      <div class="finding"><h3>4. Replies ran late in 2021</h3>
+        <p>Late replies were under 1% every quarter from 2018 to Q3 2020. They reached 15% in Q2 2021 and 19% in Q3 2021. Credit reporting and debt collection were late almost one time in five that year. Q1 2023 went back up to 12%.</p></div>
+      <div class="finding"><h3>5. Fraud has moved to digital transfers</h3>
+        <p>Fraud or scam complaints on money transfers went from 153 in 2018 to 661 in 2022. Money transfers were the fastest growing product, and since 2021 most of their complaints are about local transfers and mobile wallets.</p></div>
+      <div class="finding neutral"><h3>6. Customers go straight to the regulator online</h3>
+        <p>Online complaints went from 63% to 87%. Referrals fell from 27% to 4%. Fewer customers come to the bank first, so it has less chance to fix things early.</p></div>
+    </div>
+
+    <div>
+      <h2>Recommendations (proposals for discussion)</h2>
+      <div class="rec"><h3>Fix the fee and debit card processes first</h3>
+        <p>Review the cases behind the two highest refund rates to find what drives them. Each complaint prevented saves a refund and the cost of handling it.</p></div>
+      <div class="rec"><h3>Set an early warning on response times</h3>
+        <p>Check the late rate every week for each product, with a 5% limit. In 2021 it went from 0.1% to 15% in one quarter. A weekly check would have caught it early.</p></div>
+      <div class="rec"><h3>Strengthen controls on digital transfers</h3>
+        <p>Check the name of the person being paid, warn customers before a first payment to someone new, and hold unusual transfers for review.</p></div>
+      <div class="rec"><h3>Give customers a faster way to complain to the bank</h3>
+        <p>87% of complaints now go straight to the regulator online. Make it quicker for customers to raise a problem in the bank's own app.</p></div>
+      <div class="rec"><h3>Report the causes, not just the numbers</h3>
+        <p>Send product heads a monthly report from this model showing each issue and its refund rate, with one owner and one target per issue.</p></div>
+
+      <h2>How this was built</h2>
+      <table>
+        <tr><th>Layer</th><th>What I did</th></tr>
+        <tr><td>Database</td><td>Raw export staged, then modelled as a star schema in DuckDB: 1 fact table, 6 dimensions</td></tr>
+        <tr><td>SQL</td><td>8 analysis views using CTEs and window functions, plus 6 automated data quality checks</td></tr>
+        <tr><td>Python</td><td>Build pipeline, 18 figure reconciliation between SQL views and raw data, chart generation</td></tr>
+        <tr><td>Power BI</td><td>Model exported for Power BI with DAX measures, theme and page layout</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="row2">
+    <div class="card">
+      <div class="step">How customers complain</div>
+      <h3>Customers now complain to the regulator online</h3>
+      <div class="sub">Share of complaints by channel. 2023 covers January to August</div>
+      <img src="../images/dashboard/05_channels.png" alt="Channels">
+      <div class="insight"><div><b>Insight</b>Online complaints went from 63% to 87%. Referrals fell from 27% to 4%.</div><div><b>So what</b>Fewer customers come to the bank first, so it has less chance to fix things before a complaint is logged.</div></div>
+    </div>
+    <div class="card">
+      <div class="step">The database behind this review</div>
+      <h3>Star schema: one fact table, six dimensions</h3>
+      <div class="sub">Built in DuckDB from the raw export. The same model feeds the SQL views, the Python checks and Power BI</div>
+      <div class="model">
+        <div class="tbl"><div class="h">dim_date</div><div class="b">date_key · year · quarter<br>month · year_month</div></div>
+        <div class="tbl fact"><div class="h">fact_complaint · 62,516 rows</div><div class="b">complaint_id<br>received_date_key<br>submitted_date_key<br>product_key · issue_key<br>channel_key · state_key<br>response_key<br>is_late · timely_response<br>days_to_receive</div></div>
+        <div class="tbl"><div class="h">dim_product</div><div class="b">product · sub_product<br>product_group</div></div>
+        <div class="tbl"><div class="h">dim_issue</div><div class="b">issue · sub_issue</div></div>
+        <div class="tbl"><div class="h">dim_response</div><div class="b">outcome_group · is_closed<br>is_monetary · is_relief</div></div>
+        <div class="tbl"><div class="h">dim_channel</div><div class="b">channel · channel_group</div></div>
+        <div class="tbl"><div class="h">dim_state</div><div class="b">state_code · state_name<br>census_region</div></div>
+      </div>
+      <div class="insight" style="margin-top:12px"><div><b>Quality</b>6 automated checks run on every build. The model is not exported if any check fails.</div><div><b>Proof</b>18 headline figures are reconciled between the SQL views and the raw file. All 18 match.</div></div>
+    </div>
+  </div>
+  <div class="foot"><span>2017 starts in May and 2023 ends in August; growth compares full years 2018 and 2022, and 2023 compares January to August with the same months of 2022.</span><span>Page 2 of 2</span></div>
+</section>
+</body>
+</html>

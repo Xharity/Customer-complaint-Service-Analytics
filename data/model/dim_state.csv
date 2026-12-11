@@ -1,0 +1,52 @@
+state_key,state_code,state_name,census_region
+1,AK,Alaska,West
+2,AL,Alabama,South
+3,AR,Arkansas,South
+4,AZ,Arizona,West
+5,CA,California,West
+6,CO,Colorado,West
+7,CT,Connecticut,Northeast
+8,DC,District of Columbia,South
+9,DE,Delaware,South
+10,FL,Florida,South
+11,GA,Georgia,South
+12,HI,Hawaii,West
+13,IA,Iowa,Midwest
+14,ID,Idaho,West
+15,IL,Illinois,Midwest
+16,IN,Indiana,Midwest
+17,KS,Kansas,Midwest
+18,KY,Kentucky,South
+19,LA,Louisiana,South
+20,MA,Massachusetts,Northeast
+21,MD,Maryland,South
+22,ME,Maine,Northeast
+23,MI,Michigan,Midwest
+24,MN,Minnesota,Midwest
+25,MO,Missouri,Midwest
+26,MS,Mississippi,South
+27,MT,Montana,West
+28,NC,North Carolina,South
+29,ND,North Dakota,Midwest
+30,NE,Nebraska,Midwest
+31,NH,New Hampshire,Northeast
+32,NJ,New Jersey,Northeast
+33,NM,New Mexico,West
+34,NV,Nevada,West
+35,NY,New York,Northeast
+36,OH,Ohio,Midwest
+37,OK,Oklahoma,South
+38,OR,Oregon,West
+39,PA,Pennsylvania,Northeast
+40,RI,Rhode Island,Northeast
+41,SC,South Carolina,South
+42,SD,South Dakota,Midwest
+43,TN,Tennessee,South
+44,TX,Texas,South
+45,UT,Utah,West
+46,VA,Virginia,South
+47,VT,Vermont,Northeast
+48,WA,Washington,West
+49,WI,Wisconsin,Midwest
+50,WV,West Virginia,South
+51,WY,Wyoming,West

@@ -1,0 +1,8 @@
+channel_key,channel,channel_group
+1,Email,Digital
+2,Fax,Assisted
+3,Phone,Assisted
+4,Postal mail,Assisted
+5,Referral,Referral
+6,Web,Digital
+7,Web Referral,Referral

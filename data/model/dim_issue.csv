@@ -1,0 +1,212 @@
+issue_key,issue,sub_issue
+1,Advertising,Changes in terms from what was offered or advertised
+2,Advertising,Confusing or misleading advertising about the card
+3,"Advertising and marketing, including promotional offers",Confusing or misleading advertising about the credit card
+4,"Advertising and marketing, including promotional offers",Didn't receive advertised or promotional terms
+5,Applying for a mortgage or refinancing an existing mortgage,Not specified
+6,Attempts to collect debt not owed,Debt is not yours
+7,Attempts to collect debt not owed,Debt was already discharged in bankruptcy and is no longer owed
+8,Attempts to collect debt not owed,Debt was paid
+9,Attempts to collect debt not owed,Debt was result of identity theft
+10,Can't contact lender or servicer,Not specified
+11,Can't stop withdrawals from your bank account,Not specified
+12,Charged fees or interest you didn't expect,Not specified
+13,Closing an account,Can't close your account
+14,Closing an account,Company closed your account
+15,Closing an account,Fees charged for closing account
+16,Closing an account,Funds not received from closed account
+17,Closing on a mortgage,Closing disclosure or other related disclosures
+18,Closing on a mortgage,Not specified
+19,Closing your account,Can't close your account
+20,Closing your account,Company closed your account
+21,Communication tactics,Called before 8am or after 9pm
+22,Communication tactics,Frequent or repeated calls
+23,Communication tactics,"Used obscene, profane, or other abusive language"
+24,Communication tactics,"You told them to stop contacting you, but they keep trying"
+25,Confusing or misleading advertising or marketing,Not specified
+26,Confusing or missing disclosures,Not specified
+27,Credit limit changed,Not specified
+28,Credit monitoring or identity theft protection services,Billing dispute for services
+29,Credit monitoring or identity theft protection services,Didn't receive services that were advertised
+30,Credit monitoring or identity theft protection services,Problem canceling credit monitoring or identify theft protection service
+31,Credit monitoring or identity theft protection services,Problem with product or service terms changing
+32,Credit monitoring or identity theft protection services,Received unwanted marketing or advertising
+33,Dealing with your lender or servicer,Don't agree with the fees charged
+34,Dealing with your lender or servicer,Keep getting calls about your loan
+35,Dealing with your lender or servicer,Need information about your loan balance or loan terms
+36,Dealing with your lender or servicer,Received bad information about your loan
+37,Dealing with your lender or servicer,Trouble with how payments are being handled
+38,Excessive fees,Not specified
+39,False statements or representation,Attempted to collect wrong amount
+40,False statements or representation,"Impersonated attorney, law enforcement, or government official"
+41,False statements or representation,Indicated you were committing crime by not paying debt
+42,False statements or representation,Told you not to respond to a lawsuit they filed against you
+43,Fees or interest,Charged too much interest
+44,Fees or interest,Problem with fees
+45,Fees or interest,Unexpected increase in interest rate
+46,Fraud or scam,Not specified
+47,Getting a credit card,Application denied
+48,Getting a credit card,Card opened as result of identity theft or fraud
+49,Getting a credit card,Card opened without my consent or knowledge
+50,Getting a credit card,Delay in processing application
+51,Getting a credit card,Problem getting a working replacement card
+52,Getting a credit card,Sent card you never applied for
+53,Getting a line of credit,Not specified
+54,Getting a loan,Denied loan
+55,Getting a loan,Fraudulent loan
+56,Getting a loan or lease,Changes in terms mid-deal or after closing
+57,Getting a loan or lease,Confusing or misleading advertising or marketing
+58,Getting a loan or lease,Credit denial
+59,Getting a loan or lease,Fraudulent loan
+60,Getting a loan or lease,High-pressure sales tactics
+61,Getting a loan or lease,Problem with a trade-in
+62,Getting a loan or lease,Problem with additional add-on products or services purchased with the loan
+63,Getting a loan or lease,Problem with signing the paperwork
+64,Getting the loan,Not specified
+65,Identity theft protection or other monitoring services,Billing dispute for services
+66,Identity theft protection or other monitoring services,Didn't receive services that were advertised
+67,Identity theft protection or other monitoring services,Problem canceling credit monitoring or identify theft protection service
+68,Identity theft protection or other monitoring services,Problem with product or service terms changing
+69,Identity theft protection or other monitoring services,Received unwanted marketing or advertising
+70,Improper use of your report,Credit inquiries on your report that you don't recognize
+71,Improper use of your report,Received unsolicited financial product or insurance offers after opting out
+72,Improper use of your report,Report provided to employer without your written authorization
+73,Improper use of your report,Reporting company used your report improperly
+74,Incorrect exchange rate,Not specified
+75,Incorrect information on your report,Account information incorrect
+76,Incorrect information on your report,Account status incorrect
+77,Incorrect information on your report,Information belongs to someone else
+78,Incorrect information on your report,Information is incorrect
+79,Incorrect information on your report,Information is missing that should be on the report
+80,Incorrect information on your report,Information that should be on the report is missing
+81,Incorrect information on your report,Old information reappears or never goes away
+82,Incorrect information on your report,Personal information incorrect
+83,Incorrect information on your report,Public record information inaccurate
+84,Loan payment wasn't credited to your account,Not specified
+85,Lost or stolen check,Not specified
+86,Lost or stolen money order,Not specified
+87,Managing an account,Banking errors
+88,Managing an account,Cashing a check
+89,Managing an account,Deposits and withdrawals
+90,Managing an account,Deposits or withdrawals
+91,Managing an account,Fee problem
+92,Managing an account,Funds not handled or disbursed as instructed
+93,Managing an account,Problem accessing account
+94,Managing an account,Problem making or receiving payments
+95,Managing an account,Problem using a debit or ATM card
+96,Managing an account,Problem with fees or penalties
+97,Managing an account,Problem with renewal
+98,Managing the loan or lease,Billing problem
+99,Managing the loan or lease,Loan sold or transferred to another company
+100,Managing the loan or lease,Problem with additional products or services purchased with the loan
+101,Managing the loan or lease,Problem with fees charged
+102,Managing the loan or lease,Problem with the interest rate
+103,"Managing, opening, or closing your mobile wallet account",Not specified
+104,Money was not available when promised,Not specified
+105,Opening an account,Account opened as a result of fraud
+106,Opening an account,Confusing or missing disclosures
+107,Opening an account,Didn't receive terms that were advertised
+108,Opening an account,Unable to open an account
+109,"Other features, terms, or problems",Add-on products and services
+110,"Other features, terms, or problems",Credit card company forcing arbitration
+111,"Other features, terms, or problems",Other problem
+112,"Other features, terms, or problems",Privacy issues
+113,"Other features, terms, or problems",Problem with balance transfer
+114,"Other features, terms, or problems",Problem with cash advances
+115,"Other features, terms, or problems",Problem with convenience check
+116,"Other features, terms, or problems",Problem with customer service
+117,"Other features, terms, or problems",Problem with rewards from credit card
+118,Other service problem,Not specified
+119,Other transaction problem,Not specified
+120,"Overdraft, savings, or rewards features",Not specified
+121,Problem adding money,Not specified
+122,Problem caused by your funds being low,Bounced checks or returned payments
+123,Problem caused by your funds being low,Late or other fees
+124,Problem caused by your funds being low,Non-sufficient funds and associated fees
+125,Problem caused by your funds being low,Overdrafts and overdraft fees
+126,Problem getting a card or closing an account,Don't want a card provided by your employer or the government
+127,Problem getting a card or closing an account,Trouble closing card
+128,Problem getting a card or closing an account,Trouble getting a working replacement card
+129,Problem getting a card or closing an account,"Trouble getting, activating, or registering a card"
+130,Problem when making payments,Not specified
+131,Problem when making payments,Problem during payment process
+132,Problem when making payments,You never received your bill or did not know a payment was due
+133,Problem with a company's investigation into an existing issue,Difficulty submitting a dispute or getting information about a dispute over the phone
+134,Problem with a company's investigation into an existing issue,Investigation took more than 30 days
+135,Problem with a company's investigation into an existing issue,Problem with personal statement of dispute
+136,Problem with a company's investigation into an existing issue,Their investigation did not fix an error on your report
+137,Problem with a company's investigation into an existing issue,Was not notified of investigation status or results
+138,Problem with a credit reporting company's investigation into an existing problem,Difficulty submitting a dispute or getting information about a dispute over the phone
+139,Problem with a credit reporting company's investigation into an existing problem,Investigation took more than 30 days
+140,Problem with a credit reporting company's investigation into an existing problem,Problem with personal statement of dispute
+141,Problem with a credit reporting company's investigation into an existing problem,Their investigation did not fix an error on your report
+142,Problem with a credit reporting company's investigation into an existing problem,Was not notified of investigation status or results
+143,Problem with a lender or other company charging your account,Can't stop withdrawals from your account
+144,Problem with a lender or other company charging your account,Money was taken from your account on the wrong day or for the wrong amount
+145,Problem with a lender or other company charging your account,Transaction was not authorized
+146,Problem with a purchase or transfer,Card company isn't resolving a dispute about a purchase or transfer
+147,Problem with a purchase or transfer,Charged for a purchase or transfer you did not make with the card
+148,Problem with a purchase or transfer,Overcharged for a purchase or transfer you did make with the card
+149,Problem with a purchase shown on your statement,Card was charged for something you did not purchase with the card
+150,Problem with a purchase shown on your statement,Credit card company isn't resolving a dispute about a purchase on your statement
+151,Problem with a purchase shown on your statement,Overcharged for something you did purchase with the card
+152,Problem with additional add-on products or services,Not specified
+153,Problem with an overdraft,Overdraft charges
+154,Problem with cash advance,Not specified
+155,Problem with customer service,Not specified
+156,Problem with fraud alerts or security freezes,Not specified
+157,Problem with overdraft,Overdraft charges
+158,Problem with overdraft,"Was signed up for overdraft on card, but don't want to be"
+159,Problem with the payoff process at the end of the loan,Not specified
+160,Problems at the end of the loan or lease,Problem related to refinancing
+161,Problems at the end of the loan or lease,Problem while selling or giving up the vehicle
+162,Problems at the end of the loan or lease,Problem with paying off the loan
+163,Problems at the end of the loan or lease,Unable to receive car title or other problem after the loan is paid off
+164,Struggling to pay mortgage,Not specified
+165,Struggling to pay your bill,Credit card company won't work with you while you're going through financial hardship
+166,Struggling to pay your bill,Filed for bankruptcy
+167,Struggling to pay your bill,Problem lowering your monthly payments
+168,Struggling to pay your loan,Denied request to lower payments
+169,Struggling to pay your loan,Lender trying to repossess or disable the vehicle
+170,Struggling to pay your loan,Loan balance remaining after the vehicle is repossessed and sold
+171,Struggling to pay your loan,Not specified
+172,Struggling to pay your loan,Problem after you declared or threatened to declare bankruptcy
+173,Struggling to repay your loan,Can't get other flexible options for repaying your loan
+174,Struggling to repay your loan,Can't temporarily delay making payments
+175,Struggling to repay your loan,Problem lowering your monthly payments
+176,Threatened to contact someone or share information improperly,Contacted you after you asked them to stop
+177,Threatened to contact someone or share information improperly,Contacted you instead of your attorney
+178,Threatened to contact someone or share information improperly,Contacted your employer
+179,Threatened to contact someone or share information improperly,Talked to a third-party about your debt
+180,Took or threatened to take negative or legal action,Collected or attempted to collect exempt funds
+181,Took or threatened to take negative or legal action,Seized or attempted to seize your property
+182,Took or threatened to take negative or legal action,Sued you in a state where you do not live or did not sign for the debt
+183,Took or threatened to take negative or legal action,Sued you without properly notifying you of lawsuit
+184,Took or threatened to take negative or legal action,Threatened or suggested your credit would be damaged
+185,Took or threatened to take negative or legal action,Threatened to arrest you or take you to jail if you do not pay
+186,Took or threatened to take negative or legal action,Threatened to sue you for very old debt
+187,Took or threatened to take negative or legal action,Threatened to turn you in to immigration or deport you
+188,Trouble during payment process,Not specified
+189,Trouble using the card,Problem adding money
+190,Trouble using the card,Problem using the card to withdraw money from an ATM
+191,Trouble using the card,Problem with a check written from your prepaid card account
+192,Trouble using the card,Problem with direct deposit
+193,Trouble using the card,Trouble getting information about the card
+194,Trouble using the card,Trouble using the card to pay a bill
+195,Trouble using the card,Trouble using the card to send money to another person
+196,Trouble using the card,Trouble using the card to spend money in a store or online
+197,Trouble using your card,Account sold or transferred to another company
+198,Trouble using your card,Can't use card to make purchases
+199,Trouble using your card,Credit card company won't increase or decrease your credit limit
+200,Unable to get your credit report or credit score,Other problem getting your report or credit score
+201,Unable to get your credit report or credit score,Problem getting your free annual credit report
+202,Unauthorized transactions or other transaction problem,Not specified
+203,Unexpected or other fees,Not specified
+204,Vehicle was damaged or destroyed the vehicle,Not specified
+205,Vehicle was repossessed or sold the vehicle,Not specified
+206,"Was approved for a loan, but didn't receive money",Not specified
+207,"Was approved for a loan, but didn't receive the money",Not specified
+208,Written notification about debt,Didn't receive enough information to verify debt
+209,Written notification about debt,Didn't receive notice of right to dispute
+210,Written notification about debt,Notification didn't disclose it was an attempt to collect a debt
+211,Wrong amount charged or received,Not specified

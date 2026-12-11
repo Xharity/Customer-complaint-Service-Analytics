@@ -1,0 +1,6 @@
+response_key,response,outcome_group,is_closed,is_monetary,is_relief
+1,Closed,Explanation only,true,false,false
+2,Closed with explanation,Explanation only,true,false,false
+3,Closed with monetary relief,Monetary relief,true,true,true
+4,Closed with non-monetary relief,Non-monetary relief,true,false,true
+5,In progress,Open,false,false,false

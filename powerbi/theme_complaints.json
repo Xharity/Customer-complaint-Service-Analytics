@@ -1,0 +1,16 @@
+{
+  "name": "Customer Complaints Service Analytics",
+  "dataColors": ["#0F4C5C", "#9CC5CF", "#C8553D", "#4F7F8C", "#D6E7EB"],
+  "background": "#FFFFFF",
+  "foreground": "#1A1A1A",
+  "tableAccent": "#0F4C5C",
+  "good": "#0F4C5C",
+  "neutral": "#9CC5CF",
+  "bad": "#C8553D",
+  "textClasses": {
+    "title":  { "fontFace": "Segoe UI Semibold", "fontSize": 14, "color": "#1A1A1A" },
+    "header": { "fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#1A1A1A" },
+    "label":  { "fontFace": "Segoe UI", "fontSize": 10, "color": "#1A1A1A" },
+    "callout":{ "fontFace": "Segoe UI Semibold", "fontSize": 28, "color": "#0F4C5C" }
+  }
+}

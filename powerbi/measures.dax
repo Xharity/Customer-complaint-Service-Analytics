@@ -1,0 +1,45 @@
+// =====================================================================
+// Customer Complaints Service Analytics: DAX measures
+// Model: fact_complaint with dim_date, dim_product, dim_issue,
+//        dim_channel, dim_state, dim_response (one to many, single direction)
+// =====================================================================
+
+Complaints = COUNTROWS ( fact_complaint )
+
+Closed Complaints =
+CALCULATE ( [Complaints], dim_response[is_closed] = TRUE () )
+
+Monetary Relief = 
+CALCULATE ( [Complaints], dim_response[is_monetary] = TRUE () )
+
+Monetary Relief Rate =
+DIVIDE ( [Monetary Relief], [Closed Complaints] )
+
+Late Responses =
+CALCULATE ( [Closed Complaints], fact_complaint[is_late] = TRUE () )
+
+Late Response Rate =
+DIVIDE ( [Late Responses], [Closed Complaints] )
+
+Complaints LY =
+CALCULATE ( [Complaints], SAMEPERIODLASTYEAR ( dim_date[full_date] ) )
+
+Complaints YoY % =
+DIVIDE ( [Complaints] - [Complaints LY], [Complaints LY] )
+
+Share of Complaints =
+DIVIDE ( [Complaints], CALCULATE ( [Complaints], ALLSELECTED ( dim_product ) ) )
+
+Referral Share =
+DIVIDE (
+    CALCULATE ( [Complaints], dim_channel[channel_group] = "Referral" ),
+    CALCULATE ( [Complaints], ALL ( dim_channel ) )
+)
+
+// Flags a quarter that breaches the 5% late tolerance used in the report
+Late Rate Alert =
+IF ( [Late Response Rate] >= 0.05, "Breach", "Within tolerance" )
+
+// Ranks issues by refund rate inside the current product filter
+Refund Rate Rank =
+RANKX ( ALLSELECTED ( dim_issue[issue] ), [Monetary Relief Rate],, DESC, DENSE )
